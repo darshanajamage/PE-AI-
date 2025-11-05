@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "conditions": {"weather": "hot"},
+      "advice": "Turn off or raise the temperature of the AC when not needed."
+    },
+    {
+      "conditions": {"weather": "cold"},
+      "advice": "Use heating only in occupied rooms to save energy."
+    },
+    {
+      "conditions": {"weather": "mild"},
+      "advice": "Weather is mild, natural ventilation is best!"
+    },
+    {
+      "conditions": {"time_of_day": "morning"},
+      "advice": "Use natural sunlight instead of lights."
+    },
+    {
+      "conditions": {"time_of_day": "afternoon"},
+      "advice": "Avoid running washing machine or heater now — peak load time."
+    },
+    {
+      "conditions": {"time_of_day": "night"},
+      "advice": "Turn off lights in unused rooms and unplug idle devices."
+    },
+    {
+      "conditions": {"devices": "yes"},
+      "advice": "Consider switching to energy-efficient devices or smart plugs."
+    },
+    {
+      "conditions": {"devices": "no"},
+      "advice": "Good! Keep monitoring unnecessary power usage."
+    },
+    {
+      "conditions": {"weather": "hot", "time_of_day": "afternoon", "devices": "yes"},
+      "advice": "⚠️ High power usage detected! Use appliances after sunset for lower bills."
+    },
+    {
+      "conditions": {"weather": "cold", "time_of_day": "night"},
+      "advice": "✅ Ideal time for minimal power usage. Great energy efficiency!"
+    }
+  ]
+}
